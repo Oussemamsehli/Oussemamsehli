@@ -2,7 +2,7 @@
 
 Final-year Cloud Engineering student at **ESPRIT** (Architecture IT & Cloud), Tunis, focused on **DevSecOps** and cloud-native infrastructure.
 
-Before engineering school I spent several years as an HVAC and refrigeration technician. I now troubleshoot pipelines and clusters instead of cooling systems.
+Before engineering school I spent nearly four years troubleshooting real systems in the field; I now bring that mindset to pipelines and clusters.
 
 ### What I work on
 
@@ -15,7 +15,7 @@ Before engineering school I spent several years as an HVAC and refrigeration tec
 
 | Project | What it is | Stack |
 |---|---|---|
-| [EnergySense](https://github.com/Oussemamsehli/energysense) | Real-time IoT energy monitoring for HVAC systems, built and deployed end to end with GitOps | Spring Boot, Angular, MQTT, PostgreSQL, Jenkins, ArgoCD, Kubernetes, Terraform, Prometheus/Grafana |
+| [EnergySense](https://github.com/Oussemamsehli/energysense) | Real-time IoT energy monitoring, built and deployed end to end with GitOps | Spring Boot, Angular, MQTT, PostgreSQL, Jenkins, ArgoCD, Kubernetes, Terraform, Prometheus/Grafana |
 | [TrustedWork Tunisia](https://github.com/Oussemamsehli/Trusted-Work-Tunisia) | Freelance platform: Spring Boot microservices on a hybrid OpenStack / Azure Kubernetes cluster | Spring Boot, Angular, Kubernetes (kubeadm), OpenStack, Ansible, GitHub Actions, SonarQube |
 | [BadgeFlow](https://github.com/Oussemamsehli/ASE_project) | RFID visitor management system, built during my internship at ASE | Spring Boot, Angular Material, MySQL, JWT |
 | [World Cup Predictor](https://github.com/Oussemamsehli/wc_deployment) | Machine learning model predicting World Cup match results, served through a Flask web app | Python, scikit-learn, Flask |
