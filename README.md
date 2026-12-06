@@ -15,7 +15,8 @@ Before engineering school I spent nearly four years troubleshooting real systems
 
 | Project | What it is | Stack |
 |---|---|---|
-| [EnergySense](https://github.com/Oussemamsehli/energysense) | Real-time IoT energy monitoring, built and deployed end to end with GitOps | Spring Boot, Angular, MQTT, PostgreSQL, Jenkins, ArgoCD, Kubernetes, Terraform, Prometheus/Grafana |
+| [Ask Oussema](https://oussemamsehli.github.io/ask/) | AI assistant that answers recruiters from my CV only, hardened like a production service: per-IP rate limit, input caps, server-side prompt-leak filter, 28 evaluation questions (facts, refusals, prompt-injection attempts), Gitleaks and tests in CI ([code](https://github.com/Oussemamsehli/Oussemamsehli.github.io/tree/main/worker)) | Cloudflare Workers AI, JavaScript, GitHub Actions, Gitleaks |
+| [EnergySense](https://github.com/Oussemamsehli/energysense) | Real-time IoT energy monitoring with a GitOps pipeline (on Minikube) and a DevSecOps workflow: Gitleaks, Trivy gate on fixable HIGH/CRITICAL CVEs, Checkov | Spring Boot, Angular, MQTT, PostgreSQL, Jenkins, ArgoCD, Kubernetes, Terraform, Trivy, Checkov, Prometheus/Grafana |
 | [TrustedWork Tunisia](https://github.com/Oussemamsehli/Trusted-Work-Tunisia) | Freelance platform: Spring Boot microservices on a hybrid OpenStack / Azure Kubernetes cluster | Spring Boot, Angular, Kubernetes (kubeadm), OpenStack, Ansible, GitHub Actions, SonarQube |
 | [BadgeFlow](https://github.com/Oussemamsehli/ASE_project) | RFID visitor management system, built during my internship at ASE | Spring Boot, Angular Material, MySQL, JWT |
 | [World Cup Predictor](https://github.com/Oussemamsehli/wc_deployment) | Machine learning model predicting World Cup match results, served through a Flask web app | Python, scikit-learn, Flask |
