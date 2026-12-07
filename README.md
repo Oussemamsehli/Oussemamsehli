@@ -6,10 +6,12 @@ Before engineering school I spent nearly four years troubleshooting real systems
 
 ### What I work on
 
-- **CI/CD security**: Trivy, Gitleaks and OWASP ZAP integrated into GitLab CI during my DevSecOps internship at Core-Edge (2026)
+- **CI/CD security**: Trivy, Gitleaks and OWASP ZAP integrated into GitLab CI during my DevSecOps internship at Core-Edge (July to September 2026; that work lives on the company's private GitLab, not on this profile)
 - **GitOps & Kubernetes**: ArgoCD, Kustomize, kubeadm and managed clusters
 - **Infrastructure as Code & observability**: Terraform, Ansible, Prometheus, Grafana, Loki
 - **Networking**: Cisco NetAcad CCNA coursework (Switching, Routing & Wireless Essentials), Aviatrix Multicloud Network Associate
+
+- **Now**: preparing the CKA (target April 2027), with my labs in [cka-labs](https://github.com/Oussemamsehli/cka-labs)
 
 ### Projects
 
