@@ -29,4 +29,4 @@ Also: design of a Tier III data center for a healthcare group (team lead, ESPRIT
 
 [LinkedIn](https://www.linkedin.com/in/oussema-msehli) · oussema.msehli@esprit.tn
 
-Prefer the terminal? `curl oussemamsehli.github.io/cv.txt`
+Prefer the terminal? `curl -L oussemamsehli.github.io/cv.txt`
