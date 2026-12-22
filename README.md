@@ -2,7 +2,9 @@
 
 Final-year Cloud Engineering student at **ESPRIT** (Architecture IT & Cloud), Tunis, focused on **DevSecOps** and cloud-native infrastructure.
 
-Before engineering school I spent nearly four years troubleshooting real systems in the field; I now bring that mindset to pipelines and clusters.
+Before engineering school I spent nearly four years leading a field team and troubleshooting real systems; I now bring that mindset to pipelines and clusters.
+
+**Available full-time from July 2027**, open to France, Germany and Ireland. CV: [English](https://oussemamsehli.github.io/cv.html) · [Français](https://oussemamsehli.github.io/cv-fr.html)
 
 ### What I work on
 
@@ -17,7 +19,7 @@ Before engineering school I spent nearly four years troubleshooting real systems
 
 | Project | What it is | Stack |
 |---|---|---|
-| [Ask Oussema](https://oussemamsehli.github.io/ask/) | AI assistant that answers recruiters from my CV only, hardened like a production service: per-IP rate limit, input caps, server-side prompt-leak filter, 28 evaluation questions (facts, refusals, prompt-injection attempts), Gitleaks and tests in CI ([code](https://github.com/Oussemamsehli/Oussemamsehli.github.io/tree/main/worker)) | Cloudflare Workers AI, JavaScript, GitHub Actions, Gitleaks |
+| [Oussema AI](https://oussemamsehli.github.io/ask/) | AI assistant that answers recruiters from my CV only, hardened like a production service: per-IP rate limit, input caps, server-side prompt-leak filter, 37 evaluation questions (facts, refusals, prompt-injection attempts), Gitleaks and tests in CI ([code](https://github.com/Oussemamsehli/Oussemamsehli.github.io/tree/main/worker)) | Cloudflare Workers AI, JavaScript, GitHub Actions, Gitleaks |
 | [The data center](https://oussemamsehli.github.io/play/) | My portfolio as a small game: walk between the racks, each one opens a part of my background. Includes "Break my pipeline": pick a commit and watch Gitleaks, Trivy and Checkov stop it | JavaScript, Canvas (no framework, no external assets) |
 | [Status page](https://oussemamsehli.github.io/status/) | Live uptime of my portfolio, the game and the AI assistant, checked every 30 min with GitHub Actions (least-privilege token, retry before declaring an outage) | GitHub Actions, Node.js, JavaScript |
 | [EnergySense](https://github.com/Oussemamsehli/energysense) | Real-time IoT energy monitoring with a GitOps pipeline (on Minikube) and a DevSecOps workflow: Gitleaks, Trivy gate on fixable HIGH/CRITICAL CVEs, Checkov; container images signed with Cosign (keyless) and shipped with a signed SBOM, non-root | Spring Boot, Angular, MQTT, PostgreSQL, Jenkins, ArgoCD, Kubernetes, Terraform, Trivy, Checkov, Cosign, Syft, Prometheus/Grafana |
